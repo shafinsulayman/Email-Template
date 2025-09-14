@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Template (Responsive)</title>
+  <style>
+    body{
+      margin:0;
+      padding:0;
+      background-color:#f0f2f5;
+      font-family:'Open Sans','Arial','sans-serif';
+      line-height:1.5;
+      color:#333;
+    }
+    .email-container{
+      width:100%;
+      max-width:100%;
+      margin:0;
+      border-radius:0;
+      box-shadow:none;
+    }
+    .email-header{
+      background:linear-gradient(90deg,#0d6efd,#3f8cff);
+      color:#fff;
+      text-align:center;
+      padding:25px;
+    }
+    .email-header h1{
+      margin:0;
+      font-size:22px;
+    }
+    .email-body{
+      padding:25px;
+      background:#fff;
+    }
+    .email-body h2{
+      color:#0d6efd;
+      margin-top:0;
+      font-size:20px;
+    }
+    .email-body a.button{
+      display:inline-block;
+      padding:12px 25px;
+      margin:20px 0;
+      background:linear-gradient(90deg,#0d6efd,#3f8cff);
+      color:#fff !important;
+      text-decoration:none;
+      border-radius:6px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .email-body a.button:hover{
+      opacity:0.9;
+    }
+    .email-footer{
+      background:#f8f9fa;
+      text-align:center;
+      padding:15px;
+      font-size:14px;
+      color:#0d6efd;
+    }
+    .email-footer a{color:#0d6efd;text-decoration:none}
+
+    /* Responsive breakpoints */
+
+    /* Extra small devices (phones, ≤600px) */
+    @media (max-width:600px){
+      .email-container{max-width:100%;margin:0;border-radius:0;}
+      .email-header h1{font-size:20px;}
+      .email-body{font-size:15px;padding:20px;}
+    }
+
+    /* Small devices (≥600px) */
+    @media (min-width:600px){
+      .email-container{max-width:540px;margin:20px auto;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.1);}
+      .email-header h1{font-size:24px;}
+    }
+
+    /* Medium devices (≥768px) */
+    @media (min-width:768px){
+      .email-container{max-width:720px;}
+      .email-body{font-size:16px;}
+    }
+
+    /* Large devices (≥992px) */
+    @media (min-width:992px){
+      .email-container{max-width:960px;}
+      .email-header h1{font-size:28px;}
+      .email-body{font-size:17px;}
+    }
+
+    /* Extra large devices (≥1200px) */
+    @media (min-width:1200px){
+      .email-container{max-width:1140px;}
+      .email-body{font-size:18px;}
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Container -->
+  <div class="email-container">
+    <!-- Header -->
+    <div class="email-header">
+      <h1>Company Name</h1>
+    </div>
+
+    <!-- Body -->
+    <div class="email-body">
+      <h2>Hello John Doe</h2>
+      <p>We are excited to announce our latest updates. Check out the new features we have added just for you!</p>
+      <p>Click the button below to learn more and get started:</p>
+      <a href="#" class="button">Explore Now</a>
+      <p>Thank you for being a valued customer.</p>
+      <p>Regards,<br>Team Company</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="email-footer">
+      <p>Company Name, 123 Street, City, Country</p>
+      <p><a href="#">Unsubscribe</a> | <a href="#">Contact Us</a></p>
+    </div>
+  </div>
+</body>
+</html>
